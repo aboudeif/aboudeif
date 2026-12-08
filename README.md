@@ -24,6 +24,7 @@ Full Stack Web Developer with 3+ years of software development experience (9 yea
 | ------- | ---------- | ----- | ------- |
 | [🎹 Musical Keyboard](https://github.com/aboudeif/musical-keyboard) | An open-source web app that plays any text as music and lets you compose musical notes with an ordinary keyboard. 30 arranger styles, each with four-track MIDI accompaniment. | JavaScript · Vite · SpessaSynth · SoundFont | MIT |
 | [⏰ Waqti (وقتي)](https://github.com/aboudeif/waqti) | An open-source personal daily time-management app: one interactive 24-hour timeline, Pomodoro, reminders, and prayer times — in English and Arabic (full RTL). | TypeScript · React · Vite · Dexie.js · adhan-js | MIT |
+| [📄 PDF Toolbox](https://github.com/aboudeif/pdf-toolbox) | An open-source PDF toolkit that merges, splits and compresses PDFs entirely on-device — in the browser or as a free desktop app for Windows, macOS and Linux — with no file uploads. | TypeScript · React · Vite · Tauri · @cantoo/pdf-lib · PDF.js | Apache-2.0 |
 
 ## 🛠️ Tech stack
 
