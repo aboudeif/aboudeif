@@ -93,8 +93,9 @@ Apache-2.0
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=aboudeif&hide_border=true" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aboudeif&theme=default" />
+  <img src="https://img.shields.io/github/followers/aboudeif?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/stars/aboudeif?style=for-the-badge&logo=github" />
+  <img src="https://komarev.com/ghpvc/?username=aboudeif&style=for-the-badge&label=Profile+views" />
 </p>
 
 ---
