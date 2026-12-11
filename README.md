@@ -1,62 +1,102 @@
-# 👋 Hi, I'm Abdallah Aboudeif
+<h1 align="center">Hi, I'm Abdallah Aboudeif 👋</h1>
 
-**Full Stack Web Developer** · Alexandria, Egypt
+<p align="center">
+  <b>Full Stack Engineer</b> · Node.js · NestJS · Laravel · React<br/>
+  I build fast, secure, production-grade web platforms, from the database to the UI.
+</p>
 
-Full Stack Web Developer with 3+ years of software development experience (9 years in IT), specializing in Node.js, Laravel, and React.js — building scalable, high-performance web applications with clean, reusable, and secure code.
+<p align="center">
+  <a href="https://www.linkedin.com/in/aaboudeif"><img src="https://img.shields.io/badge/LinkedIn-aaboudeif-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:abdallah.awad.se@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aaboudeif-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aaboudeif)
-[![Email](https://img.shields.io/badge/Email-abdallah.awad.se@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abdallah.awad.se@gmail.com)
+---
 
-🔭 **Currently:** Founder & Software Engineer at [OpenTeamX](https://www.linkedin.com/company/openteamx) — a SaaS collaboration platform connecting emerging talent through team-based projects and talent assessment.
+## 🔭 What I'm building now
+
+**[OpenTeamX](https://www.linkedin.com/company/openteamx)** (Founder & Engineer): a SaaS platform where emerging talent grows through real team-based projects and skills assessment.
+Stack: React, TypeScript, Node.js, NestJS, plus an **AI gateway that routes across a pool of LLMs with automatic failover**.
+
+## 💡 What I bring to a team
+
+- **Legacy to modern:** I've led a full rewrite of a 15+ year-old undocumented marketplace platform, recovering the business logic and shipping a clean, maintainable architecture.
+- **Payments & identity:** I've built backend APIs with third-party payment and identity-verification integrations, with security (OWASP, JWT, OAuth 2.0) designed in from day one.
+- **End-to-end ownership:** from API design (OpenAPI/Swagger) and database modeling to CI/CD and deployment on Docker and AWS.
+- **9 years in IT, 3+ years in software engineering:** I understand systems, not just code.
 
 ## 💼 Experience
 
-- **OpenTeamX — Founder & Software Engineer** · Jan 2026 – Present
-  Leading development of a SaaS collaboration platform (React, TypeScript, Node.js, NestJS), including an AI gateway fronting a pool of LLMs with failover.
-- **SoftXpert — Mid-Level Web Developer** · Feb 2024 – Dec 2025
-  Led the complete rewrite of Autolina.ch, Switzerland's second-largest automotive marketplace — reverse-engineered a 15+ year-old undocumented codebase. Built backend APIs for Certifix Live Scan (U.S.) with Laravel and Node.js, integrating Stripe and Sterling Identity.
-- **Dahab Informatics — Backend Developer** · Nov 2023 – Feb 2024
-- **Freelancer — Backend Developer** · Oct 2021 – Oct 2023
+| Role | Period | Highlights |
+| ---- | ------ | ---------- |
+| **Founder & Software Engineer**, OpenTeamX | Jan 2026 – Present | SaaS collaboration platform, AI gateway with multi-LLM failover |
+| **Mid-Level Web Developer**, SoftXpert | Feb 2024 – Dec 2025 | Led the rewrite of a large automotive marketplace; built Laravel and Node.js APIs for a U.S. identity-verification platform |
+| **Backend Developer**, Dahab Informatics | Nov 2023 – Feb 2024 | Backend development |
+| **Freelance Backend Developer** | Oct 2021 – Oct 2023 | Delivered backend systems for multiple clients |
 
 ## 🚀 Featured open-source projects
 
-| Project | What it is | Stack | License |
-| ------- | ---------- | ----- | ------- |
-| [🎹 Musical Keyboard](https://github.com/aboudeif/musical-keyboard) | An open-source web app that plays any text as music and lets you compose musical notes with an ordinary keyboard. 30 arranger styles, each with four-track MIDI accompaniment. | JavaScript · Vite · SpessaSynth · SoundFont | MIT |
-| [⏰ Waqti (وقتي)](https://github.com/aboudeif/waqti) | An open-source personal daily time-management app: one interactive 24-hour timeline, Pomodoro, reminders, and prayer times — in English and Arabic (full RTL). | TypeScript · React · Vite · Dexie.js · adhan-js | MIT |
-| [📄 PDF Toolbox](https://github.com/aboudeif/pdf-toolbox) | An open-source PDF toolkit that merges, splits and compresses PDFs entirely on-device — in the browser or as a free desktop app for Windows, macOS and Linux — with no file uploads. | TypeScript · React · Vite · Tauri · @cantoo/pdf-lib · PDF.js | Apache-2.0 |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🎹 [Musical Keyboard](https://github.com/aboudeif/musical-keyboard)
+Plays any text as music and turns your keyboard into a composing tool. **30 arranger styles**, each with four-track MIDI accompaniment.
+
+`JavaScript` `Vite` `SpessaSynth` `SoundFont`
+MIT
+
+</td>
+<td width="33%" valign="top">
+
+### ⏰ [Waqti (وقتي)](https://github.com/aboudeif/waqti)
+Personal time management on one interactive 24-hour timeline: Pomodoro, reminders, prayer times. **English & Arabic with full RTL.**
+
+`TypeScript` `React` `Vite` `Dexie.js` `adhan-js`
+MIT
+
+</td>
+<td width="33%" valign="top">
+
+### 📄 [PDF Toolbox](https://github.com/aboudeif/pdf-toolbox)
+Merge, split and compress PDFs **entirely on-device**, in the browser or as a free desktop app. **No uploads, full privacy.**
+
+`TypeScript` `React` `Tauri` `PDF.js`
+Apache-2.0
+
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+**Languages:** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-**Also:** Express.js, Redux, MySQL, Sequelize, TypeORM, Mongoose, Eloquent, CI/CD, Git, OWASP, JWT, OAuth 2.0, Swagger/OpenAPI, Postman.
+**Frontend:** ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+
+**Backend:** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+
+**Data & Infra:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+
+**Practices:** CI/CD · Git · OWASP · JWT · OAuth 2.0 · Swagger/OpenAPI · Postman · Sequelize · TypeORM · Mongoose · Eloquent
 
 ## 🎓 Education & certifications
 
-- Postgraduate Diploma in Information Systems — Arab Academy for Science, Technology and Maritime Transport (AAST)
-- Bachelor of Laws — Alexandria University
-- Advanced Full-Stack Web Development — egfwd (2022)
-- React Development Cross-Skilling — egfwd (2022)
-- Full Stack Web Development Micro-Credential — Edraak (2022)
-- Advanced Data Analysis — egfwd (2021)
+- Postgraduate Diploma in Information Systems, AAST
+- Bachelor of Laws, Alexandria University
+- Advanced Full-Stack Web Development, egfwd (2022)
+- React Development Cross-Skilling, egfwd (2022)
+- Full Stack Web Development Micro-Credential, Edraak (2022)
+- Advanced Data Analysis, egfwd (2021)
 
-## 🌐 Languages
-
-Arabic (Native) · English (Fluent)
+**Languages:** Arabic (Native) · English (Fluent)
 
 ## 📈 GitHub stats
 
-![Abdallah's GitHub stats](https://github-readme-stats.vercel.app/api?username=aboudeif&show_icons=true&theme=default)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aboudeif&show_icons=true&theme=default&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aboudeif&layout=compact&hide_border=true" />
+</p>
+
+---
+
+<p align="center"><b>Open to collaboration, interesting engineering problems, and open-source contributions.</b><br/>Let's talk 👉 <a href="mailto:abdallah.awad.se@gmail.com">abdallah.awad.se@gmail.com</a></p>
