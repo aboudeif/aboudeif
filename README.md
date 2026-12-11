@@ -92,6 +92,7 @@ Apache-2.0
 
 ## 📈 GitHub stats
 
+<div style="color:#ffffff">
 <p align="center">
   <img height="170" src="https://streak-stats.demolab.com/?user=aboudeif&hide_border=true" />
 </p>
@@ -99,6 +100,7 @@ Apache-2.0
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aboudeif&theme=default" />
 </p>
+</div>
 
 ---
 
