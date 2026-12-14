@@ -65,6 +65,17 @@ Apache-2.0
 
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🕸️ [Endpoint Intelligence](https://github.com/aboudeif/endpoint-intelligence)
+Windows 11 endpoint monitoring, intelligence and forensics as an **interactive graph**: click any process, connection or service to explore its neighborhood. **Alpha** — verified on a real Windows 11 machine.
+
+`Rust` `Tauri 2` `React` `TypeScript` `SQLite`
+Apache-2.0
+
+</td>
+</tr>
 </table>
 
 ## 🛠️ Tech stack
