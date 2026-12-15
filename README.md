@@ -75,6 +75,15 @@ Windows 11 endpoint monitoring, intelligence and forensics as an **interactive g
 Apache-2.0
 
 </td>
+<td width="33%" valign="top">
+
+### 🔗 [Startup Operations](https://github.com/aboudeif/startup-operations)
+Plan your startup's value chain, link activities to **RACI roles**, spot bottlenecks, draw the operations flow map, and run **5S management**. Web + free desktop app, **local-first — data stays on your device**.
+
+`TypeScript` `React` `TanStack` `Tauri 2`
+Apache-2.0
+
+</td>
 </tr>
 </table>
 
