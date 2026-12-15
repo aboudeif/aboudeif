@@ -75,15 +75,6 @@ Windows 11 endpoint monitoring, intelligence and forensics as an **interactive g
 Apache-2.0
 
 </td>
-<td width="33%" valign="top">
-
-### 🔗 [Value Chain Studio](https://github.com/aboudeif/value-chain-app)
-Map your startup's value chain, tag the **seven Lean wastes**, and spot bottlenecks automatically. Web + free desktop app, **local-first — no account, no tracking**.
-
-`TypeScript` `React` `TanStack` `Tauri 2`
-Apache-2.0
-
-</td>
 </tr>
 </table>
 
