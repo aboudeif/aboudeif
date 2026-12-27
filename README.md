@@ -93,6 +93,22 @@ Track job applications in a free desktop app: import/export **Excel & CSV**, spr
 MIT
 
 </td>
+
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🗒️ [Sabora (سابورة اليوم)](https://github.com/aboudeif/sabora)
+A **daily Arabic whiteboard** desktop app: one board per day, handwriting pen, keyboard text and three markers. Opens at **half the screen like a sticky note** and remembers its size. **Local-first — boards stay on your device**, no account. [Download v0.2.1 for Windows](https://github.com/aboudeif/sabora/releases/download/v0.2.1/Sabora_0.2.1_x64-setup.exe)
+
+`JavaScript` `Tauri 2` `Canvas` `localStorage`
+Apache-2.0
+
+</td>
+<td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
+</td>
 </tr>
 </table>
 
