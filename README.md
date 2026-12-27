@@ -84,6 +84,15 @@ Plan your startup's value chain, link activities to **RACI roles**, spot bottlen
 Apache-2.0
 
 </td>
+<td width="33%" valign="top">
+
+### 🎯 [Job Tracker](https://github.com/aboudeif/job-tracker)
+Track job applications in a free desktop app: import/export **Excel & CSV**, spreadsheet row colours become statuses, searchable and filterable. **Local-first — data stays on your device**, no account. [Download v0.1.1 for Windows](https://github.com/aboudeif/job-tracker/releases/download/v0.1.1/Job.Tracker_0.1.1_x64-setup.exe)
+
+`TypeScript` `React` `Tauri 2` `SQLite`
+MIT
+
+</td>
 </tr>
 </table>
 
