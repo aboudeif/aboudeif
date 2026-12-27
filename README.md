@@ -99,7 +99,7 @@ MIT
 <td width="33%" valign="top">
 
 ### 🗒️ [Sabora (سابورة اليوم)](https://github.com/aboudeif/sabora)
-A **daily Arabic whiteboard** desktop app: one board per day, handwriting pen, keyboard text and three markers. The **window** opens at half the screen and can be enlarged like any program; the board keeps its original size and layout. **Local-first — boards stay on your device**, no account. [Download v0.2.2 for Windows](https://github.com/aboudeif/sabora/releases/download/v0.2.2/Sabora_0.2.2_x64-setup.exe)
+A **daily Arabic whiteboard** desktop app: one board per day, handwriting pen, keyboard text and three markers. The **window** opens at half the screen and can be enlarged like any program; the board fills the window with tiny margins. **Local-first — boards stay on your device**, no account. [Download v0.2.3 for Windows](https://github.com/aboudeif/sabora/releases/download/v0.2.3/Sabora_0.2.3_x64-setup.exe)
 
 `JavaScript` `Tauri 2` `Canvas` `localStorage`
 Apache-2.0
