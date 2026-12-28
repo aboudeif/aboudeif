@@ -108,7 +108,7 @@ Apache-2.0
 <td width="33%" valign="top">
 
 ### ⚓ [WSL Harbor](https://github.com/aboudeif/wsl-harbor)
-Manage WSL distros, apps and files with the mouse — no terminal needed. Arabic RTL & English, dark mode. A **GPL-3.0 fork of WSL UI**, with its own name and no telemetry. [Download v1.0.1 for Windows](https://github.com/aboudeif/wsl-harbor/releases/download/v1.0.1/WSL.Harbor_1.0.1_x64-setup.exe)
+Manage WSL distros, apps and files with the mouse — no terminal needed. Arabic RTL & English, dark mode. A **GPL-3.0 fork of WSL UI**, with its own name and no telemetry. [Download v1.0.2 for Windows (MSI)](https://github.com/aboudeif/wsl-harbor/releases/download/v1.0.2/WSL.Harbor_1.0.2_x64_en-US.msi)
 
 `TypeScript` `React` `Tauri 2` `Rust`
 GPL-3.0
