@@ -43,7 +43,7 @@ Stack: React, TypeScript, Node.js, NestJS, plus an **AI gateway that routes acro
 Plays any text as music and turns your keyboard into a composing tool. **30 arranger styles**, each with four-track MIDI accompaniment.
 
 `JavaScript` `Vite` `SpessaSynth` `SoundFont`
-MIT
+MIT · [Release v2.0.0](https://github.com/aboudeif/musical-keyboard/releases/tag/v2.0.0) · [Download source ZIP](https://github.com/aboudeif/musical-keyboard/archive/refs/tags/v2.0.0.zip)
 
 </td>
 <td width="33%" valign="top">
