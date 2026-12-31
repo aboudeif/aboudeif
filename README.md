@@ -49,10 +49,10 @@ MIT · [Release v2.0.0](https://github.com/aboudeif/musical-keyboard/releases/ta
 <td width="33%" valign="top">
 
 ### ⏰ [Waqti (وقتي)](https://github.com/aboudeif/waqti)
-Personal time management on one interactive 24-hour timeline: Pomodoro, reminders, prayer times. **English & Arabic with full RTL.**
+Personal time management on one interactive 24-hour timeline: Pomodoro, reminders, prayer times. **English & Arabic with full RTL.** Desktop app (Tauri), local-first, no account.
 
-`TypeScript` `React` `Vite` `Dexie.js` `adhan-js`
-MIT
+`TypeScript` `React` `Tauri` `Dexie.js` `adhan-js`
+MIT · [Release v0.2.0](https://github.com/aboudeif/waqti/releases/tag/v0.2.0) · [Download for Windows](https://github.com/aboudeif/waqti/releases/download/v0.2.0/Waqti_0.2.0_x64-setup.exe)
 
 </td>
 <td width="33%" valign="top">
